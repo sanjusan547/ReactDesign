@@ -1,0 +1,26 @@
+.tabs {
+  display: flex;
+  border-bottom: 3px solid #e6dfdf;
+  
+}
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: none;
+  font-weight: 800;
+  cursor: pointer;
+}
+.tabs button.active {
+  color: green;
+  border-bottom: 3px;
+  text-decoration: underline;
+  text-decoration-color:green;
+  text-decoration-thickness:2px;
+  text-underline-offset:3px;
+}
+@media (max-width: 480px) {
+  .tabs button {
+    font-size: 14px;
+  }
+}

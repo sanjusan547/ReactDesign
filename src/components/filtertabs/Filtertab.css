@@ -1,0 +1,50 @@
+.filter-tabs {
+  display: flex;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  background: #f8f8f8;
+  gap: 10px;
+}
+
+.filter-tabs button {
+  flex: 1;
+  padding: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: white;
+  color: #000000;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+}
+.filter-tabs button:hover {
+  background: #f0f0f0;
+}
+
+.filter-tabs button.active {
+  background: white;
+  color: rgb(0, 128,0);
+  border-bottom: 3px;
+
+
+
+}
+@media (max-width: 480px) {
+  .filter-tabs {
+    flex-direction: row;   /* stack buttons vertically */
+    gap: 8px;
+    padding: 20px;
+    overflow-x: auto;         /* ✅ allow horizontal scroll on small screens */
+    white-space: nowrap;   
+  }
+
+  .filter-tabs button {
+    flex: none;               /* remove equal width */
+    width: 30%;              /* take full width */
+    font-size: 13px;          /* slightly smaller text */
+    padding: 10px;  
+    min-width: 100px;          /* more touch-friendly */
+  }
+}
