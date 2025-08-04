@@ -1,6 +1,7 @@
 .header {
-  padding: 10px;
   text-align: center;
-  
-  
+  padding: 10px;
+  font-family: 'Segoe UI', sans-serif;
+  margin-bottom: 10px;
+  font-weight: bold;
 }

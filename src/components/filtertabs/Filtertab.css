@@ -1,9 +1,11 @@
 .filter-tabs {
   display: flex;
-  padding: 10px;
   border-bottom: 1px solid #ddd;
-  background: #f8f8f8;
-  gap: 10px;
+  flex-direction: row;   /* stack buttons vertically */
+  gap: 8px;
+  padding: 20px;
+  overflow-x: auto;         /* ✅ allow horizontal scroll on small screens */
+  white-space: nowrap;   
 }
 
 .filter-tabs button {
@@ -17,6 +19,7 @@
   font-weight: 800;
   cursor: pointer;
   transition: all 0.2s ease;
+  max-width: 120px;
 
 }
 .filter-tabs button:hover {
@@ -27,6 +30,7 @@
   background: white;
   color: rgb(0, 128,0);
   border-bottom: 3px;
+  background-color: #d3d3d370;
 
 
 

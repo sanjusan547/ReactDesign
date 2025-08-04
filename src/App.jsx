@@ -14,7 +14,7 @@ function App() {
    const [users,setUsers] = useState([
     {
     id:1,
-    name: "Reshma Rajev",
+    name: "Rajev",
     role: "UI/UX Designer",
     connections: 2,
     time: "1 week ago",
@@ -53,7 +53,7 @@ function App() {
     connections: 5,
     time: "2 hours ago",
     image: "/images/image7.jpeg"
-  }
+  },
 ]);
 
 const [sentUsers, setSentUsers] = useState([
