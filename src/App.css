@@ -45,3 +45,8 @@
     transform: rotate(360deg);
   }
 }
+@media (max-width:1049px){
+  .App {
+    max-width: 600px;
+  }
+}
